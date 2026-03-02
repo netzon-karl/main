@@ -1,0 +1,160 @@
+.benefits-gradient {
+  background: linear-gradient(to right, #1a3a5c 0%, #2d4a75 30%, #5b4a8f 60%, #7c3aed 100%);
+}
+.learn-more-btn {
+  background-color: #4B1FA6;
+  color: #fff;
+  padding: 0.6em 1.6em;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1em;
+  font-family: inherit;
+  font-weight: 400;
+  cursor: pointer;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(75,31,166,0.08);
+  text-decoration: none;
+  display: inline-block;
+}
+.learn-more-btn:hover, .learn-more-btn:focus {
+  background-color: #3a1787;
+  color: #fff;
+}
+.home {
+  font-family: Berlin Sans FB, sans-serif;
+  line-height: 1.6;
+  width: 100%;        /* full width */
+  margin: 0;          /* no auto-centering */
+  padding: 0;         /* remove side padding */
+}
+
+.hero {
+  text-align: center;
+  padding: 6rem 2rem;
+  background: linear-gradient(to right, #0073e6, #00c6ff);
+  /* Animated gradient with purple/blue color scheme */
+  .animated-gradient {
+    background: radial-gradient(ellipse at 60% 40%, #7c3aed 0%, #4b1fa6 60%, #181f3a 100%);
+    background-size: 200% 200%;
+    animation: gradientMove 8s ease-in-out infinite;
+  }
+  color: #fff;
+}
+
+.solutions, .benefits, .projects, .contact {
+  padding: 4rem 2rem;
+  width: 100%;        /* stretch across screen */
+}
+
+.cards {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  flex: 1;
+  min-width: 250px;
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.section-padding {
+  padding-left: 90px;
+  padding-right: 90px;
+}
+
+.benefit-icon {
+  transition: filter 0.3s ease;
+  cursor: pointer;
+}
+
+.benefit-icon:hover {
+  filter: invert(54%) sepia(88%) saturate(3217%) hue-rotate(299deg) brightness(101%) contrast(101%);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in-delay-1.visible {
+  transition-delay: 0.1s;
+}
+/* FAQ Accordion Styles */
+details {
+  position: relative;
+}
+
+details summary {
+  list-style: none;
+  position: relative;
+  padding-right: 2.5rem;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details summary::after {
+  content: '+';
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+  font-weight: 300;
+  transition: transform 0.3s ease;
+  color: #334155;
+}
+
+details[open] summary::after {
+  content: '−';
+  transform: translateY(-50%);
+}
+
+details[open] > *:not(summary) {
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-in-delay-2.visible {
+  transition-delay: 0.2s;
+}
+
+.fade-in-delay-3.visible {
+  transition-delay: 0.3s;
+}
+
+.fade-in-delay-4.visible {
+  transition-delay: 0.4s;
+}

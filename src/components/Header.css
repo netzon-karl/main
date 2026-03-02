@@ -1,0 +1,48 @@
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: transparent; /* transparent background */
+  box-shadow: none;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+.header.scrolled {
+  background-color: rgba(80, 80, 80, 0.6); /* grayish semi-transparent glass effect */
+  box-shadow: none;
+  backdrop-filter: blur(8px);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0.5rem 2rem;
+  box-sizing: border-box;
+  padding-left: 120px; /* space for the logo */
+  padding-right: 120px; /* space for the logo */
+}
+
+.logo img {
+  height: 50px;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #fff; /* white text for visibility on transparent background */
+  font-weight: 500;
+}
+
+.nav-list a.active {
+  border-bottom: 2px solid #0073e6;
+}

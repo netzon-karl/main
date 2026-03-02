@@ -1,0 +1,10 @@
+/* Parallax background for Home page */
+.parallax-bg {
+  background-image: url('/images/home/call-center-hotline-service-1024x635.jpg'); /* Place your background image here */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100vw;
+  min-height: 100vh;
+}
